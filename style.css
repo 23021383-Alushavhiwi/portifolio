@@ -1,0 +1,107 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+
+nav {
+    background: #333;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #00bcd4;
+}
+
+
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+
+img {
+    width: 450px;
+    
+}
+
+
+.project {
+    background: rgb(0, 0, 0);
+    margin: 15px auto;
+    padding: 15px;
+    width: 60%;
+    box-shadow: 0 0 5px gray;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .project {
+        width: 90%;
+    }
+}
+
+.project:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+pre {
+    background: #1e1e1e;
+    color: #00ffcc;
+    padding: 15px;
+    overflow-x: auto;
+    text-align: left;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+code {
+    font-family: Consolas, monospace;
+}
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+    background-image: url(4.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.image:hover .My Photo{
+    left: 50%;
+    
+}
+
+.image img{
+    transition: left 2s ease;
+    transform: (-55%);
+   
+}

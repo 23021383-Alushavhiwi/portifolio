@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<nav>
+    <h2>My Portfolio</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+
+<section id="home">
+    <h1>Hello, I'm Nemukula Alushavhiwi</h1>
+    <p>Aspiring Computer Scientist</p>
+    <div class="image">
+    <img src=3.jpg alt="My Photo">
+    </div>
+</section>
+
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>My name is Nemukula Alushavhiwi. I started schoolat Tshidzini</p>
+     <p>Primary school I went to Funzwani Secondary School Thats where  </p>
+        <p> I completed matric, I am studying Computer Science and Mathematics.</p>
+        <p> @ the Univesity of Venda 
+        "I kwon it might not be easy but we will make it some day giving up is not an option" </p>
+        
+
+    <h3>Skills</h3>
+    <ul>
+        <li>HTML & CSS</li>
+        <li>Java</li>
+        <li>C++</li>
+    </ul>
+
+    <h3>Goals</h3>
+    <p>My Goal is to become Data Scientist Help compunes and indersties make disition </p>
+</section>
+
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    
+    <div class="project">
+   
+        <h3>Student Management System</h3>
+        <p>A system to manage student data such as registration, searching, and deletion.</p>
+        <p><strong>Tools:</strong> Java</p>
+
+        <pre><code>
+import java.util.ArrayList;
+import java.util.Scanner;
+
+class Student {
+    int id;
+    String name;
+    int age;
+
+    Student(int id, String name, int age) {
+        this.id = id;
+        this.name = name;
+        this.age = age;
+    }
+
+    void display() {
+        System.out.println("ID: " + id + ", Name: " + name + ", Age: " + age);
+    }
+}
+
+public class StudentManagementSystem {
+    public static void main(String[] args) {
+        ArrayList<Student> students = new ArrayList<>();
+        Scanner input = new Scanner(System.in);
+
+        while (true) {
+            System.out.println("1. Add | 2. View | 3. Search | 4. Exit");
+            int choice = input.nextInt();
+
+            switch (choice) {
+                case 1:
+                    System.out.print("Enter ID: ");
+                    int id = input.nextInt();
+                    input.nextLine();
+
+                    System.out.print("Enter Name: ");
+                    String name = input.nextLine();
+
+                    System.out.print("Enter Age: ");
+                    int age = input.nextInt();
+
+                    students.add(new Student(id, name, age));
+                    break;
+
+                case 2:
+                    for (Student s : students) s.display();
+                    break;
+
+                case 3:
+                    System.out.print("Enter ID: ");
+                    int searchId = input.nextInt();
+                    for (Student s : students)
+                        if (s.id == searchId) s.display();
+                    break;
+
+                case 4:
+                    return;
+            }
+        }
+    }
+}
+        </code></pre>
+    </div>
+
+
+    <div class="project">
+        <h3>Calculator App</h3>
+        <p>
+        A C++ program that performs basic arithmetic operations using 
+        user input and switch-case logic. Includes error handling for division by zero.
+        </p>
+        <p><strong>Tools:</strong> C++</p>
+
+        <pre><code>
+#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    double num1, num2;
+    char op;
+
+    cout &lt;&lt;  &lt;&lt; endl;
+    cout &lt;&lt; "Enter first number: ";
+    cin &gt;&gt; num1;
+
+    cout &lt;&lt; "Enter operator (+, -, *, /): ";
+    cin &gt;&gt; op;
+
+    cout &lt;&lt; "Enter second number: ";
+    cin &gt;&gt; num2;
+
+    switch(op) {
+        case '+':
+            cout &lt;&lt; "Result = " &lt;&lt; num1 + num2;
+            break;
+        case '-':
+            cout &lt;&lt; "Result = " &lt;&lt; num1 - num2;
+            break;
+        case '*':
+            cout &lt;&lt; "Result = " &lt;&lt; num1 * num2;
+            break;
+        case '/':
+            if (num2 != 0)
+                cout &lt;&lt; "Result = " &lt;&lt; num1 / num2;
+            else
+                cout &lt;&lt; "Error: Division by zero!";
+            break;
+        default:
+            cout &lt;&lt; "Invalid operator!";
+    }
+
+    return 0;
+}
+        </code></pre>
+    </div>
+
+</section>
+
+</section>
+    </div>
+</section>
+
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: xavhixoa@gmail.com</p>
+    <p>GitHub: https://github.com/23021383-Alushavhiwi</p>
+    <p>LinkedIn: www.linkedin.com/in/alushavhiwi-ṋemukula-083a68286</p>
+    <p>Cell: 0664453336</p>
+</section>
+
+
+    
+
+
+</body>
+</html>
